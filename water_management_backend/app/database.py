@@ -12,7 +12,7 @@ POSTGRES_SERVER = os.environ.get("POSTGRES_SERVER", "localhost")
 POSTGRES_PORT = os.environ.get("POSTGRES_PORT", "5432")
 POSTGRES_DB = os.environ.get("POSTGRES_DB", "WMS_db")
 
-# --- FIX: Use an f-string to build the URL ---
+# --- FIX: Use an f-string to build the URL --- TEST
 DATABASE_URL = f"postgresql+psycopg://{POSTGRES_USER}:{POSTGRES_PASSWORD}@{POSTGRES_SERVER}:{POSTGRES_PORT}/{POSTGRES_DB}"
 
 engine = create_engine(DATABASE_URL)
